@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14251e">
-<title>FullBody 2.1 · Cloud Edition</title>
+<title>FullBody Private · Cloud Edition</title>
 <style>
 :root{color-scheme:light;--bg:#f3f5ef;--ink:#15271e;--card:#fff;--line:#d4ded4;--muted:#466052;--accent:#226747;--soft:#e1efe4;--hero:#142c21;--on:#f2faf4}
 :root[data-theme=dark]{color-scheme:dark;--bg:#101913;--ink:#ecf6ed;--card:#19251d;--line:#405547;--muted:#abc1b0;--accent:#8de0ab;--soft:#263e30;--hero:#203c2c;--on:#f2faf4}
@@ -16,10 +16,15 @@
 .wrap{max-width:62rem}header strong{letter-spacing:-.05em}header small{letter-spacing:.07em}nav{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.3rem;position:relative;z-index:3;align-items:center}nav button,.nav-more summary{border:0;background:transparent;display:flex;align-items:center;justify-content:center;gap:.45rem;color:var(--muted);padding:.5rem}nav button[aria-current]{background:var(--soft);color:var(--accent)}nav svg{width:1.35rem;height:1.35rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.nav-more{margin:0}.nav-more summary{cursor:pointer;min-height:44px;font-weight:650}.nav-more div{position:absolute;inset-inline-end:0;top:100%;background:var(--card);border:1px solid var(--line);padding:.35rem;border-radius:.75rem;min-width:10rem}.nav-more div button{width:100%;justify-content:start}
 .workout-cover{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:1rem;overflow:hidden;padding:clamp(1.2rem,4vw,2.4rem);background:linear-gradient(120deg,#102825,#205447)}.workout-cover h1{font-size:clamp(1.65rem,4vw,2.75rem);margin:.6rem 0 1.2rem}.workout-cover h1 b{display:inline-grid;place-items:center;min-width:1.2em;background:#b8f2cd;color:#173829;border-radius:.2em}.workout-cover button{background:#b8f2cd;color:#14352f;border:0;padding-inline:1.25rem}.cover-photos{display:flex;justify-content:center;align-items:center;direction:ltr}.cover-photos img{width:40%;aspect-ratio:3/4;object-fit:cover;border-radius:.65rem;border:2px solid #d5e8dc;transform:rotate(-6deg)}.cover-photos img+img{margin-left:-13%;transform:rotate(0)}.cover-photos img:last-child{transform:rotate(6deg)}.totals{grid-template-columns:1fr 1fr}.totals h2{color:var(--muted);font-size:.92rem}.totals strong{font-size:1.8rem;font-variant-numeric:tabular-nums}.exercise-head h2{letter-spacing:-.02em}.set{padding:.35rem .2rem;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.set input[type=number]{background:var(--bg);text-align:center}.set:has(:checked){box-shadow:inset 3px 0 var(--accent)}
 @media(max-width:680px){.wrap{padding-bottom:calc(6rem + env(safe-area-inset-bottom))}nav{position:fixed;bottom:0;inset-inline:0;margin:0;border-radius:.9rem .9rem 0 0;padding:.3rem .15rem max(.3rem,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,.72fr);gap:0;box-shadow:0 -4px 18px #0001}nav>button{flex-direction:column;gap:.1rem;min-width:0;font-size:.78rem;line-height:1.15;padding:.35rem .12rem;overflow-wrap:anywhere}.nav-more div{top:auto;bottom:100%}.nav-more summary{font-size:.8rem}.workout-cover{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}.cover-photos img{width:60%}.cover-photos img:first-child{display:none}.totals .card{padding:.8rem}.set input{padding-inline:.25rem}}
+
+:root{--accent:#176ad2;--bg:#f4f4f6;--ink:#121316;--soft:#dfedff;--muted:#58616b;--line:#d5d8dd}
+:root[data-theme=dark]{--bg:#101012;--card:#1c1c1f;--ink:#f7f7f8;--line:#37373d;--muted:#b3b3bd;--soft:#182c45;--accent:#58a6ff}
+body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",system-ui,sans-serif}.wrap{max-width:52rem}header strong{font-size:1.55rem}.card{border-radius:.7rem;box-shadow:none}.workout-cover{display:block;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:1.2rem}.workout-cover h1{font-size:1.65rem;letter-spacing:-.03em}.workout-cover h1 b{background:var(--soft);color:var(--accent);border-radius:.35rem;padding:.1em .3em}.workout-cover button,button.primary{width:100%;background:#1671d9;color:white;font-weight:700;border-radius:.55rem;padding:.7rem}.workout-cover .cover-photos{display:none}.exercise-head h2,.exercise-head h3{color:var(--accent)}.exercise-photo img{width:3.65rem}.exercise-photo{border-radius:50%}.exercise-list li{padding:.85rem 0}.private-log .set,.log-columns{display:grid;grid-template-columns:2rem minmax(3rem,1.3fr) repeat(3,minmax(0,1fr)) 2.4rem;gap:.22rem;align-items:center;text-align:center}.log-columns{color:var(--muted);font-size:.77rem;font-weight:650;margin-top:.7rem}.private-log .set{border:0;border-radius:.25rem;padding:.2rem 0}.prior-cell{color:var(--muted);font-size:.8rem}.private-log .set input[type=number]{background:transparent;border:0;border-radius:.25rem;font-weight:680;min-height:44px}.private-log .set input[type=checkbox]{accent-color:#27884e;width:1.35rem;height:1.35rem}.private-log .set:has(:checked){background:#def1e4;box-shadow:none}:root[data-theme=dark] .private-log .set:has(:checked){background:#203d2c}.private-log .set label{font-size:0}.private-log .set input{font-size:1rem}nav button[aria-current]{background:transparent;color:var(--accent)}.totals strong{color:var(--accent)}.photo-full{border-radius:.4rem}
+:root[data-theme=dark]{--bg:#000;--card:#1c1c1e;--accent:#408af5;--line:#303033;--soft:#182d48}.private-log{background:var(--bg);border:0;border-bottom:1px solid var(--line);border-radius:0;padding:1rem .25rem}.private-log .exercise-photo img{width:2.9rem}.private-log .exercise-head h2{font-size:1.13rem}.private-log .set input[type=number]{border:1px solid var(--line);border-radius:.5rem}.private-log .set:has(:checked) input{border-color:transparent}.private-log .set>span{border-radius:.45rem;background:var(--card);padding:.4rem 0}.private-log .set input[type=checkbox]{width:1.65rem;height:1.65rem;accent-color:#74aa46}.workbar,.liveStats,.sheetHead,.clockRow,.switcher,.muscleRow{display:flex;align-items:center;gap:.55rem}.workbar{background:var(--card);padding:.65rem;position:sticky;top:0;z-index:2}.workbar b,.sheetHead h2,.muscleRow progress{flex:1}.workbar button{border-radius:2rem}.finishBtn,.switcher button[aria-pressed=true]{background:#3984ec;color:#fff}.liveStats{padding:.8rem .25rem;border-bottom:1px solid var(--line);justify-content:space-between;color:var(--muted);font-size:.85rem}.liveStats strong{display:block;color:var(--ink);font-size:1.1rem}.liveStats #liveTime{color:var(--accent)}#refPanel{margin:auto auto 0;border-radius:1.6rem 1.6rem 0 0;width:min(100%,36rem);max-width:100%;padding:1rem 1rem max(1.2rem,env(safe-area-inset-bottom))}#refPanel:before{content:"";display:block;width:3rem;height:.3rem;border-radius:1rem;background:var(--muted);margin:0 auto 1rem}.sheetHead{text-align:center}.switcher button{flex:1}.clockRow{justify-content:center;margin:2rem auto}.clockRow output{border:.38rem solid #408af5;border-radius:50%;width:min(49vw,13rem);aspect-ratio:1;display:grid;place-items:center;font-size:clamp(2rem,8vw,3.8rem);font-variant-numeric:tabular-nums}.muscleRow{margin:.8rem 0}.muscleRow span{min-width:6rem}.muscleRow progress{accent-color:#408af5}.log-columns{text-transform:uppercase}.private-log [data-action=addSet]{width:100%}#view:has(.workbar) #bar{height:3px;display:block;margin:0}
 </style>
 </head>
 <body><div class="wrap">
-<header class="row spread"><div><strong>FullBody 2.1</strong><small>Cloud Edition</small></div><div class="row"><select id="lang" aria-label="Sprache / زبان / Language"><option value="de">Deutsch</option><option value="fa">فارسی</option><option value="en">English</option></select><button id="theme" type="button"></button><button id="account" type="button"></button></div></header>
+<header class="row spread"><div><strong>FullBody</strong><small>Private Edition</small></div><div class="row"><select id="lang" aria-label="Sprache / زبان / Language"><option value="de">Deutsch</option><option value="fa">فارسی</option><option value="en">English</option></select><button id="theme" type="button"></button><button id="account" type="button"></button></div></header>
 <div class="row"><div id="status" role="status"></div><button type="button" id="reauth" hidden></button></div><div id="offlineStatus" class="muted" role="status" hidden></div><div id="notice" role="alert" hidden></div>
 <nav id="nav"></nav><main id="view"></main>
 <input type="file" id="import" accept=".json,application/json" hidden>
@@ -27,7 +32,7 @@
 <form id="loginForm" class="stack"><label><span id="emailLabel"></span><input name="email" type="email" autocomplete="username" required></label><label><span id="passwordLabel"></span><input name="password" type="password" autocomplete="current-password" required></label><button class="primary" id="signIn"></button><p id="loginError" role="alert"></p></form></dialog>
 </div>
 <dialog id="ownDialog"><h2 id="ownTitle"></h2><form id="ownForm" class="stack"><label><span id="ownNameLabel"></span><input id="ownName" maxlength="120"></label><label><span id="cameraLabel"></span><input id="cameraFile" type="file" accept="image/*" capture="environment"></label><label><span id="galleryLabel"></span><input id="galleryFile" type="file" accept="image/*"></label><img hidden id="ownPreview" width="100" alt=""><p role="status" id="ownError"></p><button id="ownSave" class="primary" type="submit"></button><button type="button" id="ownClose"></button></form></dialog>
-<dialog id="exercisePhoto" class="photo-dialog" aria-labelledby="photoTitle"><div class="row spread"><h2 id="photoTitle"></h2><form method="dialog"><button id="closePhoto" type="submit"></button></form></div><img id="photoFull" class="photo-full" width="360" height="360" alt=""></dialog>
+<dialog id="refPanel" aria-labelledby="refContent"><div id="refContent"></div></dialog><dialog id="exercisePhoto" class="photo-dialog" aria-labelledby="photoTitle"><div class="row spread"><h2 id="photoTitle"></h2><form method="dialog"><button id="closePhoto" type="submit"></button></form></div><img id="photoFull" class="photo-full" width="360" height="360" alt=""></dialog>
 <script>
 'use strict';
 const E={
@@ -176,7 +181,7 @@ function items(session) {
 const emptySet = () => ({kg:'',reps:'',rir:'',done:false});
 function cleanSession(s, draft=false) {
   if (!obj(s) || !Object.hasOwn(P,s.plan) || typeof s.id!=='string' || !idPattern.test(s.id) || !(draft && s.date==='') && (typeof s.date!=='string' || !datePattern.test(s.date)) || !obj(s.sets)) throw Error('session');
-  const out={id:s.id,plan:s.plan,...fields(s,sessionFields),extra:s.extra===true,mode:s.mode==='house'?'house':'gym',custom:[],sets:{}};
+  const out={id:s.id,plan:s.plan,...fields(s,sessionFields),...(Number(s.started)>0?{started:String(Number(s.started))}:{}),extra:s.extra===true,mode:s.mode==='house'?'house':'gym',custom:[],sets:{}};
   if(s.custom!==undefined && (!Array.isArray(s.custom)||s.custom.some(id=>!customKey(id)||!Array.isArray(s.sets[id]))))throw Error('custom');
   out.custom=[...new Set(s.custom||[])];
   for(const id of out.custom)out.sets[id]=s.sets[id];
@@ -212,7 +217,7 @@ function storedJSON(key,persistent=true) {
 const pref = key => get(PREFIX+key);
 const langIndex = () => ['de','fa','en'].indexOf(lang);
 let lang = ['de','fa','en'].includes(pref('lang')) ? pref('lang') : 'de';
-let theme = ['light','dark'].includes(pref('theme')) ? pref('theme') : matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+let theme = ['light','dark'].includes(pref('theme')) ? pref('theme') : 'dark';
 const t = key => words[key]?.[langIndex()] ?? key;
 let auth = storedJSON(PREFIX+'auth',false);
 if (!uuidPattern.test(auth?.user?.id??'') || typeof auth?.access_token!=='string' || typeof auth?.refresh_token!=='string') auth=null;
@@ -481,15 +486,15 @@ function trainingView() {
   const completed=list.reduce((n,i)=>n+setList(d,i).filter(s=>s.done).length,0);
   const meta=sessionFields.map(k=>field(k,d[k],'draft',k==='date'?'date':k==='notes'?'textarea':'number')).join('');
   const exercises=list.map(i=>{
-    const prior=[...box.data.sessions].sort((a,b)=>b.date.localeCompare(a.date)).find(s=>s.sets[i.id]?.some(x=>x.done));
+    const prior=[...box.data.sessions].reverse().sort((a,b)=>b.date.localeCompare(a.date)).find(s=>s.sets[i.id]?.some(x=>x.done));
     const prev=prior?`<p class="muted">${t('previous')} · ${prior.sets[i.id].filter(s=>s.done).map(s=>esc(s.kg||'—')+' kg × '+esc(s.reps)).join(' · ')}</p>`:'';
     const rows=setList(d,i).map((s,j)=>{
       const attrs=`data-exercise="${i.key}" data-index="${j}"`;
-      return `<div class="set"><span>${j+1}</span>${field('kg',s.kg,'set','number','kg',attrs)}${field('reps',s.reps,'set','number',t(i.unit),attrs)}${field('rir',s.rir,'set','number','RIR',attrs)}<label>${t('done')}<input data-group="set" data-key="done" ${attrs} type="checkbox" ${s.done?'checked':''}></label>${customKey(i.id)?button('removeSet',t('removeSet'),`data-id="${i.id}" data-index="${j}" style="grid-column:2/-1"`):''}</div>`;
+      return `<div class="set"><span>${j+1}</span><small class="prior-cell">${prior?.sets[i.id]?.[j]?.done?esc(prior.sets[i.id][j].kg||"—")+" × "+esc(prior.sets[i.id][j].reps):"—"}</small>${field('kg',s.kg,'set','number','kg',attrs)}${field('reps',s.reps,'set','number',t(i.unit),attrs)}${field('rir',s.rir,'set','number','RIR',attrs)}<label>${t('done')}<input data-group="set" data-key="done" ${attrs} type="checkbox" ${s.done?'checked':''}></label>${customKey(i.id)?button('removeSet',t('removeSet'),`data-id="${i.id}" data-index="${j}" style="grid-column:2/-1"`):''}</div>`;
     }).join('');
-    return `<section class="card">${exerciseHead(i,"h2")}${prev}${guide(i.id)}${rows}${customKey(i.id)?button('addSet',t('addSet'),`data-id="${i.id}"`):''}</section>`;
+    return `<section class="card private-log">${exerciseHead(i,"h2")}${guide(i.id)}<div class="log-columns"><span>#</span><span>${t("previous")}</span><span>kg</span><span>${t(i.unit)}</span><span>RIR</span><span>✓</span></div>${rows}${customKey(i.id)?button('addSet',t('addSet'),`data-id="${i.id}"`):''}</section>`;
   }).join('');
-  return (d.mode==='house'?warmup():'')+card(t(d.mode||'gym')+' · '+d.plan+' · '+t(d.plan),`<div class="fields">${meta}</div><p id="count">${completed} / ${total} ${t('sets')}</p><progress id="bar" value="${completed}" max="${total}" aria-labelledby="count"></progress>`)+exercises+ownControls(d)+`<div class="row">${d.extra?'':button('extra',t('extra'))}${button('finish',t('finish'),'class="primary"')}${button('discard',t('cancel'))}</div>`;
+  return `<div class="workbar">${button('nav','⌄',`data-tab="home" aria-label="${t('home')}"`)}<b>Workout</b>${button('refClock','◷',`aria-label="${tr('Uhr','ساعت','Clock')}"`)}${button('finish',tr('Beenden','پایان','Finish'),'class="finishBtn"')}</div><progress id="bar" value="${completed}" max="${total}"></progress><div class="liveStats"><div>${tr('Dauer','مدت','Duration')}<strong id="liveTime">—</strong></div><div>${tr('Volumen','حجم','Volume')}<strong id="liveVolume">—</strong></div><div>${t('sets')}<strong id="liveSets">${completed}</strong></div>${button('muscles','▥',`aria-label="${tr('Muskelverteilung','توزیع ست‌ها','Muscle distribution')}"`)}</div><span id="count" hidden></span>${d.mode==='house'?warmup():''}${exercises}${ownControls(d)}<details class="card"><summary>${tr('Workout-Details','مشخصات جلسه','Workout details')}</summary><div class="fields">${meta}</div></details><div class="row">${d.extra?'':button('extra',t('extra'))}${button('discard',t('cancel'))}</div>`;
 }
 function numeric(value) { return value!=='' && value!=null && Number.isFinite(Number(value)) ? Number(value) : null; }
 function protein(day) { return proteins.some(k=>numeric(day[k])!==null)?proteins.reduce((n,k)=>n+(numeric(day[k])??0),0):null; }
@@ -570,7 +575,7 @@ function render() {
   const cloud=auth?`<div class="card row spread"><span dir="ltr">${esc(auth.user.email)}</span>${button('sync',t('sync'))}</div>`:'';
   const conflicts=conflict?card(t('sync'),`<p>${t('conflict')}</p><div class="row">${button('localWins',t('localWins'))}${button('cloudWins',t('cloudWins'))}${button('json',t('json'))}${button('cloudExport',t('cloudExport'))}</div>`):'';
   $('view').innerHTML=cloud+conflicts+views[tab]();
-  showStatus();
+  liveSummary();showStatus();
 }
 function go(view) {
   if (view==='train' && tab!=='train' && !box.data.draft) chosen=nextPlan();
@@ -650,12 +655,61 @@ $('theme').onclick=()=>{
 };
 $('view').addEventListener('click',handleAction);
 $('nav').addEventListener('click',handleAction);
+const tr=(de,fa,en)=>[de,fa,en][langIndex()];
+const formatClock=ms=>{const n=Math.max(0,Math.floor(ms/1000));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
+const clocks={timer:{value:60000,start:0},watch:{value:0,start:0}};
+let clockMode='timer';
+function clockValue(key){
+  const c=clocks[key],elapsed=c.start?Date.now()-c.start:0;
+  return Math.max(0,c.value+(key==='timer'?-elapsed:elapsed));
+}
+function updateClock(){
+  const dial=$('clockReadout');
+  if(!dial || !$('refPanel').open)return;
+  if(clockMode==='timer'&&clockValue('timer')===0){clocks.timer.value=0;clocks.timer.start=0;}
+  dial.textContent=formatClock(clockValue(clockMode));
+  if($('clockToggle'))$('clockToggle').textContent=clocks[clockMode].start?tr('Pause','مکث','Pause'):tr('Starten','شروع','Start');
+}
+function clockPanel(){
+  const title=tr('Uhr','ساعت','Clock');
+  $('refContent').innerHTML=panelHeading(title)+`<div class="switcher">${['timer','watch'].map((m,i)=>button('clockMode',i?tr('Stoppuhr','کرنومتر','Stopwatch'):tr('Timer','تایمر','Timer'),`data-mode="${m}" aria-pressed="${m===clockMode}"`)).join('')}</div><div class="clockRow">${clockMode==='timer'?button('less','−15s'):''}<output id="clockReadout"></output>${clockMode==='timer'?button('more','+15s'):''}</div>${button('toggleClock','Start','id="clockToggle" class="primary"')}${button('resetClock',tr('Zurücksetzen','بازنشانی','Reset'))}`;
+  if(!$('refPanel').open)$('refPanel').showModal();updateClock();
+}
+function panelHeading(title){return `<div class="sheetHead"><h2>${title}</h2>${button('shut','×',`aria-label="${t('close')}"`)}</div>`;}
+const muscleGroups=[
+ ['Brust','سینه','Chest','chest incline wall'],['Rücken','پشت','Back','row pulldown reverse wraise floorpull'],['Schultern','شانه','Shoulders','lateral selfraise'],['Bizeps','جلو بازو','Biceps','biceps hammer selfcurl'],['Trizeps','پشت بازو','Triceps','triceps narrow'],['Beine & Gesäß','پا و باسن','Legs & glutes','legpress curlleg rdl lunge goblet hip squat hinge bridge stepback'],['Rumpf','میان‌تنه','Core','deadbug pallof carry bug sideplank']];
+function breakdown(){
+  const d=box.data.draft, scores=new Map();
+  for(const i of items(d)){const n=setList(d,i).filter(x=>x.done).length;if(!n)continue;
+    const g=muscleGroups.find(g=>g[3].split(' ').includes(i.id));
+    const label=g?g[langIndex()]:t('unnamed');scores.set(label,(scores.get(label)||0)+n);}
+  const rows=[...scores].sort((a,b)=>b[1]-a[1]);
+  $('refContent').innerHTML=panelHeading(tr('Muskelverteilung','توزیع ست‌ها','Muscle distribution'))+`<p>${tr('Abgeschlossene Sätze nach Hauptmuskelgruppe','ست‌های انجام‌شده بر اساس گروه عضلانی اصلی','Completed sets by primary muscle group')}</p>`+ (rows.map(([k,n])=>`<div class="muscleRow"><span>${esc(k)}</span><progress max="${rows[0][1]}" value="${n}"></progress><b>${n}</b></div>`).join('')||t('noData'));
+  $('refPanel').showModal();
+}
+function liveSummary(){
+  const d=box.data.draft;if(!d||tab!=='train'||!$('liveVolume'))return;
+  let volume=0,done=0;
+  for(const i of items(d))for(const s of setList(d,i))if(s.done){done++;if(!['sec','secSide'].includes(i.unit))volume+=(Number(s.kg)||0)*(Number(s.reps)||0);}
+  $('liveVolume').textContent=Number(volume.toFixed(1))+' kg';$('liveSets').textContent=done;
+  $('liveTime').textContent=d.started?formatClock(Date.now()-Number(d.started)):formatClock(Number(d.duration||0)*60000);
+}
+$('refPanel').addEventListener('click',handleAction);
+setInterval(()=>{liveSummary();updateClock();},500);
+
 function handleAction(ev) {
   const b=ev.target.closest('button[data-action]');
   if (!b) return;
   const {action,plan,date,id}=b.dataset;
   notice(null);
   switch(action) {
+    case 'refClock':clockPanel();break;
+    case 'muscles':breakdown();break;
+    case 'shut':$('refPanel').close();break;
+    case 'clockMode':clockMode=b.dataset.mode;clockPanel();break;
+    case 'more':case 'less':clocks.timer.value=Math.max(0,clockValue('timer')+(action==='more'?15000:-15000));if(clocks.timer.start)clocks.timer.start=Date.now();updateClock();break;
+    case 'toggleClock':{const c=clocks[clockMode];if(c.start){c.value=clockValue(clockMode);c.start=0;}else{if(clockMode==='timer'&&!c.value)c.value=60000;c.start=Date.now();}updateClock();break;}
+    case 'resetClock':clocks[clockMode]={value:clockMode==='timer'?60000:0,start:0};updateClock();break;
     case 'photo': {
       const exerciseId=b.dataset.exerciseId;
       if (!photoFor(exerciseId)) break;
@@ -673,7 +727,7 @@ function handleAction(ev) {
     case 'addSet': mutate(d=>d.draft.sets[id].push(emptySet()));break;
     case 'removeSet': if(confirm(t('removeSet')+'?'))mutate(d=>d.draft.sets[id].splice(Number(b.dataset.index),1));break;
     case 'pick': chosen=plan; render(); break;
-    case 'start': mutate(d=>{d.draft={id:uid(),plan:chosen,mode:trainingMode,custom:[],date:today(),extra:false,sets:{}};}); break;
+    case 'start': mutate(d=>{d.draft={id:uid(),started:String(Date.now()),plan:chosen,mode:trainingMode,custom:[],date:today(),extra:false,sets:{}};}); break;
     case 'extra': mutate(d=>{d.draft.extra=true;}); break;
     case 'discard': if (confirm(t('cancel')+'?')) mutate(d=>{d.draft=null;}); break;
     case 'finish': {
@@ -751,7 +805,7 @@ async function prepareOffline() {
   if (!navigator.serviceWorker || !window.caches) { show('offlineUnavailable'); return; }
   const workerURL=new URL('./sw.js',location.href);
   const shell=new URL('./index.html',workerURL);
-  const cacheName='FullBody-2.0:'+new URL('./',workerURL).pathname+':5';
+  const cacheName='FullBody-2.0:'+new URL('./',workerURL).pathname+':6';
   async function check() {
     if (navigator.serviceWorker.controller?.scriptURL!==workerURL.href) return false;
     const cached=await caches.match(shell.href,{cacheName});
