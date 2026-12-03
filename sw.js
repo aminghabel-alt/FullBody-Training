@@ -4,7 +4,7 @@ const scope = new URL(self.registration.scope);
 const shell = new URL('index.html', scope);
 const routes = [scope.pathname, shell.pathname];
 const cachePrefix = 'FullBody-2.0:' + scope.pathname + ':';
-const cacheName = cachePrefix + '4';
+const cacheName = cachePrefix + '5';
 
 function isAppPage(response) {
   if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) return false;
